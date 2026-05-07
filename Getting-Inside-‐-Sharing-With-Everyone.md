@@ -75,5 +75,30 @@ By default, this will run VRChat in VR mode if possible. You can enforce Desktop
 <img width="743" height="528" alt="image" src="https://github.com/user-attachments/assets/d92b32a1-c842-4f0b-9507-450804a2b07b" />
 
 # Android / iOS
+The link you are given should start with `https://`. `vrchat://` links simply do not work on Android/iOS.
+
+There is no easy way for you to launch VRChat immediately into an instance, so you will have to do it via bookmark or through the link in an easily accessible location. (Discord channel, Telegram group, etc.)
+
+1. Add the link as a bookmark to your preferred browser of choice
+2. Open the bookmark
+3. While VRChat is running in the background (not necessarily in an instance) click on "Invite Me"
+4. You can then join the instance via pop-up or from inside VRChat once "Invite Me" has been pressed
+
+You can make this easier to access by adding the link to your browser's home screen.
+
+## Android Homescreen
+Using the browser's "Add to Home Screen" button on the invite page will not work.
+
+The link treats the browser shortcut as a [progressive web application](https://en.wikipedia.org/wiki/Progressive_web_app), so it strips all of the extras on the given link. In short, it cuts the link down to just `vrchat.com/home`.
+
+If you really want to have a shortcut like this from the home screen then you need to find a "Website Shortcut" app. We sadly cannot recommend any so you will have to do some research yourself.
 
 # Handheld VR (Quest, Pico, etc.)
+The link you are given should start with `https://`. `vrchat://` links simply do not work on handheld VR.
+
+There is no quick way for you to join into a shared instance outside of VRChat, so you will have to invite yourself through the system browser.
+
+1. Add the link as a bookmark to your preferred browser of choice
+2. Open the bookmark
+3. While in VRChat click on "Invite Me" on the browser
+4. Accept your own invite inside of VRChat
