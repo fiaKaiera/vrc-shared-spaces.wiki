@@ -24,3 +24,16 @@ Similar to VRChat by default, instances created for sharing a home world dictate
   - This requires [VRC+](https://hello.vrchat.com/vrchatplus) to create, but is free to maintain after.
   - **Group+** works the similar to Friends+ but with group members instead.
   - **Group Public** is more similar to Public, allowing random people to come in. This has the unfortunate effect of prolonging the visibility of the instance if all group members leave, and you may be forced to close the instance and have to send members a new link to the instance.
+- **Public** - Treats your instance as Public. Anyone can join. If you want your instance to be Public, remember to be careful for those who join with malicious intent.
+
+## Instance Expiry
+All instances created will end up "out of date". This can lead to situations where some people cannot join due to the instance and their version of VRChat being different, or in situations where the world author changes specific parts of their world.
+
+The following are reasons to update your instance:
+- VRChat instance updates
+<br>**Example:** "The instance you are trying to join is on an older version." is an error that open-beta or non-PC users face when VRChat changes underlying functions to instances.
+- Specific world author changes
+<br>**Example:** The instance capacity (a.k.a. the amount of users an instance can hold) is changed. Your current instance will maintain the old amount, no matter how many times the world gets updated. However, changes inside the world file itself should be fine without updating the instance link (geometry, in-world scripts, lighting, etc.)
+
+Should any of these apply, remember to **close** the instance, as those using the older link may not know that a new link has been created.
+<br>**Note:** You do not have to re-make the instance link often, as these updates are done far in-between. An ideal time to refresh the link should be at least 1-2 times a year.
