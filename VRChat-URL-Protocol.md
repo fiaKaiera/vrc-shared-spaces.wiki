@@ -41,7 +41,7 @@ The protocol follow similar parameters that of `http://` and `https://` where th
    - `~region()` - instance region. Uses `use`, `usw`, `eu`, or `jp` depending on region
 
 - `&shortName=***` - instance short name. Automatically generated and cannot be changed. Can be omitted.
-   - the value is based on the instance and world created (`&id=`)
+   - the value is based on the instance and world created, (`&id=`) and if it's locked or unlocked
    - the value of this determines if the link used is a locked or unlocked link
 
 - `&attach=1` - tells VRChat to open the instance info within the VRChat expanded menu if not already running
