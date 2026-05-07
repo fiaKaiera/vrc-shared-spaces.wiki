@@ -37,3 +37,21 @@ The following are reasons to update your instance:
 
 Should any of these apply, remember to **close** the instance, as those using the older link may not know that a new link has been created.
 <br>**Note:** You do not have to re-make the instance link often, as these updates are done far in-between. An ideal time to refresh the link should be at least 1-2 times a year.
+
+## Hosting an Instance
+Simply create an instance of your choosing like usual.
+There are plenty of ways of creating an instance:
+1. [VRChat Home](https://vrchat.com/home)
+2. Within VRChat
+3. Third-party tools like [VRCX](https://github.com/vrcx-team/VRCX)
+
+If the instance is created from within VRChat, enter the instance, open the instance menu, expand it and choose "View In Website"
+
+You should end up with a page similar to this:
+
+<img width="580" height="303" alt="image" src="https://github.com/user-attachments/assets/b5001fbf-dade-4604-8899-1ef8aac3d8b1" />
+
+- For PC users, right-click on the "Launch World" button and copy the link address.
+  - You should have a link that starts with `vrchat://` instead of `https://`
+- If you have non-PC users among your group, copy the page's URL or the locked link as well.
+
