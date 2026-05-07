@@ -1,0 +1,79 @@
+Those who belong in the home you share should receive [a link from the host](https://github.com/fiaKaiera/vrc-shared-spaces/wiki/Getting-Inside-%E2%80%90-As-Host).
+
+If you hold one, you can utilize this to launch VRChat directly without waiting for invites from other people.
+<br>There are several ways of utilizing the link. Simply follow the instructions from the following below or through the section list beside this page.
+
+1. [PC - As a Desktop Shortcut](#pc---as-a-desktop-shortcut)
+2. [Linux / macOS](#linux--macos)
+3. [Steam - Override on Enter](#steam---override-on-enter)
+4. [Steam - Separated](#steam---separated)
+5. [Android / iOS](#android--ios)
+6. [Handheld VR](#handheld-vr-quest-pico-etc) (Quest, Pico, etc.)
+
+> [!WARNING]
+> If you enter the instance when the instance is closed, please contact the host. (the one who gave the link)
+
+# PC - As a Desktop Shortcut
+The link you are given should start with `vrchat://`.
+
+1. Right-click on Desktop / File Explorer
+2. New -> Shortcut
+3. Paste the link, then "Next"
+4. Name your shortcut, then "Finish"
+
+<img width="707" height="486" alt="image" src="https://github.com/user-attachments/assets/1381a17c-26f2-446d-92bd-e1d4d4046fab" />
+
+You can change the icon to your liking after by right-clicking on the shortcut, then "Properties" -> "Change Icon..."
+
+By default, this will run VRChat in VR mode if possible. You can enforce Desktop mode by adding `--no-vr` after the link. Make sure there's a space in between the link and `--no-vr`.
+
+If you run the shortcut that contains only the link while in VRChat, it will show the instance itself on the VRChat expanded menu instead of opening VRChat.
+
+# Linux / macOS
+The link you are given should start with `vrchat://`.
+
+> [!NOTE]
+> If you're running via Linux or macOS, then experience using it is assumed. (Sorry, I'm not experienced with Linux)
+> <br>If not, then running it from Steam via Proton is better.
+
+Use `launch.exe` in VRChat's directory for running VRChat.
+<br>Then paste the link given to you as a launch argument.
+
+By default, this will run VRChat in VR mode if possible. You can enforce Desktop mode by adding `--no-vr` after the link. Make sure there's a space in between the link and `--no-vr`.
+
+# Steam - Override on Enter
+The link you are given should start with `vrchat://`.
+
+> [!NOTE]
+> This will replace the world you enter in to the set instance. Going back to your home world will still be from where you set it.
+> 
+> If your home world is the same as the given link, then you will be sent to your personal instance, not the instance coming from the link.
+
+1. Right-click on VRChat -> Properties
+2. Paste the link as Launch Option
+3. Close the window, and you will be sent to the instance when running VRChat.
+<img width="742" height="526" alt="image" src="https://github.com/user-attachments/assets/9d03c11e-16cd-4749-ade6-37ff4cf15670" />
+
+# Steam - Separated
+The link you are given should start with `vrchat://`.
+
+If you want to enter the instance as a separate shortcut, you need to add `launch.exe` to your Steam Library.
+1. Right-click on VRChat -> Manage -> Browse Local Files
+2. Copy the location of the VRChat folder
+3. On Steam's top bar -> Games -> "Add a Non-Steam Game to My Library" -> Browse...
+4. Paste the VRChat folder location -> Open
+5. Select `launch.exe` (or `launch` if file extensions are hidden)
+6. Add Selected Programs
+7. Right-click on "launch" in your Library -> Properties
+8. Paste the link as Launch Option
+<br>(alternatively if you are running multiple shortcuts, paste the link as Target instead.
+9. Enable "Include in VR Library" to have the shortcut available in VR.
+10. Close the window, and running the shortcut will send you to the instance upon running VRChat.
+
+By default, this will run VRChat in VR mode if possible. You can enforce Desktop mode by adding `--no-vr` after the link or by itself in Launch Options. Make sure there's a space in between the link and `--no-vr`.
+
+<img width="743" height="528" alt="image" src="https://github.com/user-attachments/assets/d92b32a1-c842-4f0b-9507-450804a2b07b" />
+
+# Android / iOS
+
+# Handheld VR (Quest, Pico, etc.)
