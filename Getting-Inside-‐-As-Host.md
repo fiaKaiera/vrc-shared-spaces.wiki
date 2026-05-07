@@ -88,5 +88,11 @@ Give these the following to the members of your shared home, and do not forget t
 ### With non-PC users
 - If you have non-PC users among your group, copy the page's URL or the locked link as well.
 
+# Other Use Cases
+This kind of system can be used for any situation that calls for people needing to get inside a specific instance without sending an invite or navigating through groups. However, this only works for one instance situations and the instance should never be closed, so instance queues do not work with this system.
 
-
+Examples:
+- Event Café Staff
+- Classrooms
+- Meeting Rooms
+- Movie Night
