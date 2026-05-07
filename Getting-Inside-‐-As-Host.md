@@ -68,9 +68,10 @@ There are plenty of ways of creating an instance:
 4. [Share the instance](#sharing-the-instance)
 
 ### Third-party tools like [VRCX](https://github.com/vrcx-team/VRCX)
-Something like this should give you the locked link for the instance. Open the link inside your browser and then [share the instance](#sharing-the-instance).
+Something like this should give you the locked link for the instance.
+<br>Open the link inside your browser and then [share the instance](#sharing-the-instance).
 
-If the instance is created from within VRChat, enter the instance, open the instance menu, expand it and choose "View In Website"
+If the instance is created from within VRChat, enter the instance, open the instance menu, expand it and choose "View In Website".
 
 # Sharing the Instance
 You should end up with a page similar to this:
