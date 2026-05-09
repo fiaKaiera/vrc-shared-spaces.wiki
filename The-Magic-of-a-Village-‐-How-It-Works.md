@@ -1,4 +1,11 @@
-If you don't want to make this system yourself, we suggest you try out [fiaKaiera's Unique Spawnpoints](https://github.com/fiaKaiera/vpm-listing/tree/main/Packages/net.fiakaiera.spawnpoints#unique-spawnpoints).
+# How It Works
+It all boils down to one simple idea: **Unique Spawnpoints**.
+<br>This gives you the opportunity to put players into their own spot, whether it's individual rooms, houses, pods, etc.
+
+Simply put, you want to teleport the player to a specified spot determined by what info the player has, usually through their display name.
+<br>This can only be done through Udon.
+
+If you don't want to make this system yourself, there are people who have done it before! We suggest you try out [fiaKaiera's Unique Spawnpoints](https://github.com/fiaKaiera/vpm-listing/tree/main/Packages/net.fiakaiera.spawnpoints#unique-spawnpoints).
 
 # Using Display Name
 The user ID and username are inaccessible via Udon, so the only way to determine users is through their Display Name.
@@ -10,6 +17,8 @@ The user ID and username are inaccessible via Udon, so the only way to determine
 
 The following example teleports the `LocalPlayer`'s location to a specified `Transform` if the specified `displayName` matches.
 <br>Even though using the following example is usable on its own, unless you only plan to detect one user, do not use this as there are better ways of teleporting multiple users to their destinations.
+
+It's important that you add a slight delay of at least 10 frames before you teleport the player. Otherwise it would simply outright fail.
 
 ## UdonSharp
 ```csharp
