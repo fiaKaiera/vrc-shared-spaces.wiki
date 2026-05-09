@@ -21,14 +21,18 @@ One robust solution to this is Guribo's [UdonVoiceUtils](https://github.com/Guri
 # Visibility Zones
 Visibility Zones dictate what is visible or not depending on where the player is. If they are in the visibility zone, they can see what's inside and hidden when they are outside. This mostly matters to the local player, not to others in the instance, as visibility doesn't really affect whether others are in an area or not.
 
+This is also good to do for performance in general, as even having static objects active can have a performance cost.
+
+Area when a player is present vs not<br>
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/c83acc6f-e13d-46c6-b95a-e00a60092696" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/10cd24e3-5fbc-4566-9591-17f5a3930a60" />
+
 > [!WARNING]
 > Be careful when disabling synced objects, especially pickups, as players can bring pickups outside areas.
 > Some Udon prefabs need to run in the background or desync when disabled to be then enabled later.
 > For pickups, you can make players drop and reset pickups when they exit a visibility zone
 
 In Udon, this is as simple as using a trigger collider and enabling or disabling objects depending on whether they enter or exit an area.
-
-This is also good to do for performance in general, as even having static objects active can have a performance cost.
 
 ### Simple UdonSharp Snippet
 This only disables objects when the player leaves the area and vice-versa. It also starts objects disabled by default when started. This does not prevent players with pickups dropping pickups when they leave the area.
@@ -81,8 +85,8 @@ If you have rooms far away from each other, you can simply enclose the room with
 - Camera drones also interact with collision. Best to take note of these in situations where the drone can easily get out of bounds.
 
 Boxing from the outside vs inside (normals flipped)
-<br><img width="471" height="412" alt="image" src="https://github.com/user-attachments/assets/ab9406ae-c85a-409c-8ab0-9a612aafe8e5" />
-<img width="503" height="375" alt="image" src="https://github.com/user-attachments/assets/89f1f5de-464b-48c5-9519-b754c251ab32" />
+<br><img height="375" alt="image" src="https://github.com/user-attachments/assets/ab9406ae-c85a-409c-8ab0-9a612aafe8e5" />
+<img height="375" alt="image" src="https://github.com/user-attachments/assets/89f1f5de-464b-48c5-9519-b754c251ab32" />
 
 ## Using Post-processing
 The easiest yet most-effective way to do it is through Post-process Volumes if you have post-processing in your scene, as this both obstructs the view of the camera AND the player's vision. However, this does not work on quest, as post-processing doesn't work on quest.
