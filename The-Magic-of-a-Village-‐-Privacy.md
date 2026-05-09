@@ -71,7 +71,7 @@ You can obstruct the local player's view through several means to prevent them f
 
 For puzzle makers, this is a good solution to prevent others from trying to gain the system by looking what's outside.
 
-### Using Boxing
+## Using Boxing
 If you have rooms far away from each other, you can simply enclose the room within a cube to block the view. Better if it's set as an Occluder for performance.
 
 > [!WARNING]
