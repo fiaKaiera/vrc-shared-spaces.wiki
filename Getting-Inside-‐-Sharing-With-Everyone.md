@@ -10,6 +10,9 @@ If you hold one, you can utilize this to launch VRChat directly without waiting 
 5. [Android / iOS](#android--ios)
 6. [Handheld VR](#handheld-vr-quest-pico-etc) (Quest, Pico, etc.)
 
+> [!NOTE]
+> If the link you are given starts with `vrchat://` and ends with `&attach=1`, launching this shortcut while you're already inside VRChat will show the instance details of the link inside VRChat, allowing you to re-join the instance without restarting.
+
 > [!WARNING]
 > If you enter the instance when the instance is closed, please contact the host. (the one who gave the link)
 
@@ -26,8 +29,6 @@ The link you are given should start with `vrchat://`.
 You can change the icon to your liking after by right-clicking on the shortcut, then "Properties" -> "Change Icon..."
 
 By default, this will run VRChat in VR mode if possible. You can enforce Desktop mode by adding `--no-vr` after the link. Make sure there's a space in between the link and `--no-vr`.
-
-If you run the shortcut that contains only the link while in VRChat, it will show the instance itself on the VRChat expanded menu instead of opening VRChat.
 
 # Linux / macOS
 The link you are given should start with `vrchat://`.
