@@ -22,6 +22,9 @@ It's important that you add a slight delay of at least 10 frames before you tele
 
 ## UdonSharp
 ```csharp
+// From vrc-shared-spaces by fiaKaiera
+// https://github.com/fiaKaiera/vrc-shared-spaces (MIT license)
+
 const int FRAME_DELAY = 10;
 
 VRCPlayerApi localPlayer;
@@ -52,6 +55,9 @@ Even though the following example is usable on its own, unless you only plan to 
 
 ## UdonSharp
 ```csharp
+// From vrc-shared-spaces by fiaKaiera
+// https://github.com/fiaKaiera/vrc-shared-spaces (MIT license)
+
 VRCPlayerApi localPlayer;
 [SerializeField] string persistenceKey = "LocationSaved";
 [SerializeField] string persistenceValue = "Yes";
