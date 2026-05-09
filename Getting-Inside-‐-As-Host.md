@@ -36,7 +36,9 @@ The following are reasons to update your instance:
 <br>**Example:** The instance capacity (a.k.a. the amount of users an instance can hold) is changed. Your current instance will maintain the old amount, no matter how many times the world gets updated. However, changes inside the world file itself should be fine without updating the instance link (geometry, in-world scripts, lighting, etc.)
 
 Should any of these apply, remember to **close** the instance, as those using the older link may not know that a new link has been created.
-<br>**Note:** You do not have to re-make the instance link often, as these updates are done far in-between. An ideal time to refresh the link should be at least 1-2 times a year.
+
+> [!NOTE]
+> You do not have to re-make the instance link often, as these updates are done far in-between. An ideal time to refresh the link should be at least 1-2 times a year.
 
 # Hosting an Instance
 Simply create an instance of your choosing like usual.
@@ -83,11 +85,13 @@ Give these the following to the members of your shared home, and do not forget t
 
 ### PC Users Only
 - For PC users, right-click on the "Launch World" button and copy the link address.
-    - You should have a link that starts with `vrchat://` instead of `https://`
-
+    - You should have a link that starts with `vrchat://` instead of `https://`.
+    - More details about the `vrchat://` protocol can be found [here](https://github.com/fiaKaiera/vrc-shared-spaces/wiki/VRChat-URL-Protocol).
 
 ### With non-PC users
+- Follow the steps above if you still have PC users.
 - If you have non-PC users among your group, copy the page's URL or the locked link as well.
+    - You should have a link that starts with `https://`.
 
 # Other Use Cases
 This kind of system can be used for any situation that calls for people needing to get inside a specific instance without sending an invite or navigating through groups. However, this only works for one instance situations and the instance should never be closed, so instance queues do not work with this system.
