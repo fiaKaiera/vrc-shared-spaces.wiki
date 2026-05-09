@@ -3,7 +3,7 @@ It all boils down to one simple idea: **Unique Spawnpoints**.
 <br>This gives you the opportunity to put players into their own spot, whether it's individual rooms, houses, pods, etc.
 
 Simply put, you want to teleport the player to a specified spot determined by what info the player has, usually through their display name.
-<br>This can only be done through Udon.
+This can only be done through Udon.
 
 If you don't want to make this system yourself, there are people who have done it before! We suggest you try out [fiaKaiera's Unique Spawnpoints](https://github.com/fiaKaiera/vpm-listing/tree/main/Packages/net.fiakaiera.spawnpoints#unique-spawnpoints).
 
