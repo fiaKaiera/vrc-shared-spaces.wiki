@@ -66,7 +66,7 @@ If you want to enter the instance as a separate shortcut, you need to add `launc
 6. Add Selected Programs
 7. Right-click on "launch" in your Library -> Properties
 8. Paste the link as Launch Option
-<br>(alternatively if you are running multiple shortcuts, paste the link as Target instead.
+<br>(alternatively if you are running multiple shortcuts, paste the link and replace whatever is there as Target instead.
 9. Enable "Include in VR Library" to have the shortcut available in VR.
 10. Close the window, and running the shortcut will send you to the instance upon running VRChat.
 
@@ -86,12 +86,12 @@ There is no easy way for you to launch VRChat immediately into an instance, so y
 
 You can make this easier to access by adding the link to your browser's home screen.
 
-## Android Homescreen
-Using the browser's "Add to Home Screen" button on the invite page will not work.
-
-The link treats the browser shortcut as a [progressive web application](https://en.wikipedia.org/wiki/Progressive_web_app), so it strips all of the extras on the given link. In short, it cuts the link down to just `vrchat.com/home`.
-
-If you really want to have a shortcut like this from the home screen then you need to find a "Website Shortcut" app. We sadly cannot recommend any so you will have to do some research yourself.
+> [!WARNING]
+> Using the browser's "Add to Home Screen" button on the invite page will not work.
+> 
+> The link treats the browser shortcut as a [progressive web application](https://en.wikipedia.org/wiki/Progressive_web_app), so it strips all of the extras on the given link. In short, it cuts the link down to just `vrchat.com/home`.
+> 
+> If you really want to have a shortcut like this from the home screen then you need to find a "Website Shortcut" app. We sadly cannot recommend any so you will have to do some research yourself.
 
 # Handheld VR (Quest, Pico, etc.)
 The link you are given should start with `https://`. `vrchat://` links simply do not work on handheld VR.
