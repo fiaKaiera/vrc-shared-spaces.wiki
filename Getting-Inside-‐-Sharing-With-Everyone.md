@@ -97,7 +97,7 @@ You can make this easier to access by adding the link to your browser's home scr
 # Handheld VR (Quest, Pico, etc.)
 The link you are given should start with `https://`. `vrchat://` links simply do not work on handheld VR.
 
-There is no quick way for you to join into a shared instance outside of VRChat, so you will have to invite yourself through the system browser.
+There is no quick way for you to join into a shared instance outside of VRChat, so you will have to invite yourself through the system browser. Fortunately, you can do so without closing VRChat at all.
 
 1. Add the link as a bookmark to your preferred browser of choice
 2. Open the bookmark
