@@ -7,7 +7,7 @@ When creating a world as a shared space, it's expected that the world size to be
 This page doesn't go in-depth on optimization, as many have discussed this before. In Furality, there are several talks already that have been done with this in mind. You can find all of them in the [main README for this repo](https://github.com/fiaKaiera/vrc-shared-spaces/blob/main/README.md). Try to do your own research and techniques as well to figure out what is the best for you.
 
 ## Example: Hop Cat Hometown
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/0e3717e6-b624-486c-a498-8bd9a211a257" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/0e3717e6-b624-486c-a498-8bd9a211a257" />
 
 Hop Cat Hometown is one of those shared spaces made by fiaKaiera for their friends. A stripped down [public version can be found here](https://vrchat.com/home/world/wrld_93be5aca-680d-425f-aca3-4486b624a9ef/info), removing the interiors for the sake of privacy.
 
