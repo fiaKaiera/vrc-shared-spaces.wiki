@@ -12,7 +12,7 @@ This page doesn't go in-depth on optimization, as many have discussed this befor
 Hop Cat Hometown is one of those shared spaces made by fiaKaiera for their friends. A stripped down [public version can be found here](https://vrchat.com/home/world/wrld_93be5aca-680d-425f-aca3-4486b624a9ef/info), removing the interiors for the sake of privacy.
 
 As of May 10, the Hop Cat Hometown contains the following:
-- Max bounds of 300m/sq
+- Island span of 300m² (floating islands included)
 - Homes for 19 residents (some complete, some incomplete)
   - Contains a video player
   - Has a lock function
@@ -23,6 +23,8 @@ As of May 10, the Hop Cat Hometown contains the following:
   - Café
   - Arcade, with a tennis area
   - A race track, toggleable, found north of the Hopcat Sapling (East) teleport point
+  - "Game Show" area
+  - History area
 - Movement options
   - OpenFlight
   - Gliders
