@@ -46,8 +46,8 @@ The following techniques are used:
   - Many items are disabled this way to make way for performance, saving in both processing and performance costs
 - **Toggleable items**
   - Most synced pickups rarely used are replaced with static variants. Though it requires interaction to turn it back into a pickup, this saves pickups from constantly syncing even when idle
-- **Lower Update On Distance**
-  - Depending on the distance of the player some Udon scripts update lower when they are far away, such as doors
+- **Distance-based Update Rate**
+  - Depending on the distance of the player some Udon scripts update higher or lower depending if they are close to an object or not, such as doors
 - **Lighter shaders**
   - Most of the materials are simply s-ilent's [Filamented](https://gitlab.com/s-ilent/filamented). It is compatible with [VRC Light Volumes](https://github.com/REDSIM/VRCLightVolumes), which can be used for lighting around the whole island rather than using realtime lights
   - For glowing in object lighting s-ilent's [Fake Lights](https://gitlab.com/s-ilent/fake-lights) are used
