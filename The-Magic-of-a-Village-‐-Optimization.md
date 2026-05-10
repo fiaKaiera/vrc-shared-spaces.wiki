@@ -37,32 +37,48 @@ Although there is a lot to this world, the world size is only `87.93 MB` as of M
 <br>The world is built to have fiaKaiera having a performance constantly above 60 FPS in VR solo. (above 72FPS in enclosed interiors)
 <br>This world is a somewhat aggressive example of optimization in performance and network efficiency.
 
+### Techniques Used
 The following techniques are used:
 - **Occlusion culling**
   - Easy to do, geometry is hidden based on your position and view of the camera
-  - Some places deliberately hide geometry behind objects so they do not render such as areas behind homes or the floating islands covered by the mountain
+  - Some places deliberately hide geometry behind objects so they do not render, such as areas behind homes or the floating islands covered by the mountain
+
 - **Loading areas**
-  - Many of the areas of the island have different loading zones. One obvious example is in the history area, just below the Hopcat Sapling (East) teleport
+  - Many of the areas of the island have different loading zones. One obvious example is in the history area, under the stairs by the Hopcat Sapling (East) teleport point
   - Many items are disabled this way to make way for performance, saving in both processing and performance costs
+
 - **Toggleable items**
-  - Most synced pickups rarely used are replaced with static variants. Though it requires interaction to turn it back into a pickup, this saves pickups from constantly syncing even when idle
+  - Most synced pickups and Udon-related objects that are rarely used are replaced with static variants. Though it requires interaction to turn it back into a pickup, this saves pickups from constantly syncing or updating even when idle, with the static variants being able to unload when outside their loading zone
+
 - **Distance-based Update Rate**
   - Depending on the distance of the player some Udon scripts update higher or lower depending if they are close to an object or not, such as doors
+
 - **Lighter shaders**
   - Most of the materials are simply s-ilent's [Filamented](https://gitlab.com/s-ilent/filamented). It is compatible with [VRC Light Volumes](https://github.com/REDSIM/VRCLightVolumes), which can be used for lighting around the whole island rather than using realtime lights
   - For glowing in object lighting s-ilent's [Fake Lights](https://gitlab.com/s-ilent/fake-lights) are used
+
 - **Light baking**
   - Having baked lights rather than realtime lights is simply way better for performance
+  - [VRC Light Volumes](https://github.com/REDSIM/VRCLightVolumes) is a good way for having better lighting interact with avatars without resorting to real-time lights
+
 - **Shadow removal**
   - To save on draw calls, most minor items do not bring out shadows to save on re-draws
+
 - **Level of Detail (LOD)**
   - The farther you go, the lower the poly-count of an object is
   - Importantly, transparent materials are swapped with opaque ones to prevent overdraw
+
 - **GPU instancing on materials**
   - An alternative to static batching, this allows you to put multiple copies of the same model in bulk without adding a lot more draw calls
+
 - **Aggressive Texture Compression**
-  - As people tend not to zoom in close on details, you don't really need high definition everywhere
-  - This is more aggressively done in UI
+  - As people tend not to zoom in close on details, you don't really need high definition everywhere. Many textures are compressed into atlasses that are less than 1024x1024, even forgoing using normal maps in places most do not notice
+  - This is more aggressively done in UI, to even have textures sized down to 64x64 or 32x32, as most of the time they are viewed from a decent distance away
+
 - **Sound Compression / Mono Sound**
   - Mono is done on spacial audio and some short interactive sounds, like lights flickering or interacting using the smartphone.
   - This is adjusted only to the point where the quality is not noticeable that it is lowered
+
+- **Unified Font**
+  - A highly-specific filesize-saving measure and for consistency. All instances of any Text or TMP_Text component uses [Noto Sans Japanese](https://fonts.google.com/noto/specimen/Noto+Sans+JP).
+  - If not managed well, multi-language fonts can be large, especially compiled as a text atlas for TextMeshPro.
