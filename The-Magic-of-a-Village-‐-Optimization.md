@@ -48,7 +48,7 @@ The following techniques are used:
 - **Lower Update On Distance**
   - Depending on the distance of the player some Udon scripts update lower when they are far away, such as doors
 - **Lighter shaders**
-  - Most of the materials are simply s-ilent's [Filamented](https://gitlab.com/s-ilent/filamented). It is compatible with VRC Light Volumes, which can be used for lighting around the whole island rather than using realtime lights
+  - Most of the materials are simply s-ilent's [Filamented](https://gitlab.com/s-ilent/filamented). It is compatible with [VRC Light Volumes](https://github.com/REDSIM/VRCLightVolumes), which can be used for lighting around the whole island rather than using realtime lights
   - For glowing in object lighting s-ilent's [Fake Lights](https://gitlab.com/s-ilent/fake-lights) are used
 - **Light baking**
   - Having baked lights rather than realtime lights is simply way better for performance
