@@ -54,7 +54,7 @@ The following techniques are used:
   - Having baked lights rather than realtime lights is simply way better for performance
 - **Shadow removal**
   - To save on draw calls, most minor items do not bring out shadows to save on re-draws
-- **Level of Detail (LOD)
+- **Level of Detail (LOD)**
   - The farther you go, the lower the poly-count of an object is
   - Importantly, transparent materials are swapped with opaque ones to prevent overdraw
 - **GPU instancing on materials**
