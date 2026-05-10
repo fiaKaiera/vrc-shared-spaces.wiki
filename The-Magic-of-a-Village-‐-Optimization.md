@@ -1,0 +1,67 @@
+> Because it's not just avatars lagging you over,
+> *especially* for a world made for many.
+
+# Optimization is *very* important
+When creating a world as a shared space, it's expected that the world size to be big, expecting for many to not have as much performance. However, there are plenty of ways to make a world beautiful and yet performant for containing several people.
+
+This page doesn't go in-depth on optimization, as many have discussed this before. In Furality, there are several talks already that have been done with this in mind. You can find all of them in the [main README for this repo](https://github.com/fiaKaiera/vrc-shared-spaces/blob/main/README.md). Try to do your own research and techniques as well to figure out what is the best for you.
+
+## Example: Hop Cat Hometown
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/0e3717e6-b624-486c-a498-8bd9a211a257" />
+
+Hop Cat Hometown is one of those shared spaces made by fiaKaiera for their friends. A stripped down [public version can be found here](https://vrchat.com/home/world/wrld_93be5aca-680d-425f-aca3-4486b624a9ef/info), removing the interiors for the sake of privacy.
+
+As of May 10, the Hop Cat Hometown contains the following:
+- Max bounds of 300m/sq
+- Homes for 19 residents (some complete, some incomplete)
+  - Contains a video player
+  - Has a lock function
+  - Has toggleable curtains
+  - Has unique items per home
+- Special guest houses
+- Accomodations
+  - Café
+  - Arcade, with a tennis area
+  - A race track, toggleable, found north of the Hopcat Sapling (East) teleport point
+- Movement options
+  - OpenFlight
+  - Gliders
+  - Teleport Points
+  - Ziplines
+- Spatial sound in some locations
+- Smartphone system
+- Food area
+- Several minor things
+
+Although there is a lot to this world, the world size is only `87.93 MB` as of May 10.
+<br>This world is a somewhat aggressive example of optimization in performance and network efficiency.
+
+The following techniques are used:
+- **Occlusion culling**
+  - Easy to do, geometry is hidden based on your position and view of the camera
+  - Some places deliberately hide geometry behind objects so they do not render such as areas behind homes or the floating islands covered by the mountain
+- **Loading areas**
+  - Many of the areas of the island have different loading zones. One obvious example is in the history area, just below the Hopcat Sapling (East) teleport
+  - Many items are disabled this way to make way for performance, saving in both processing and performance costs
+- **Toggleable items**
+  - Most synced pickups rarely used are replaced with static variants. Though it requires interaction to turn it back into a pickup, this saves pickups from constantly syncing even when idle
+- **Lower Update On Distance**
+  - Depending on the distance of the player some Udon scripts update lower when they are far away, such as doors
+- **Lighter shaders**
+  - Most of the materials are simply s-ilent's [Filamented](https://gitlab.com/s-ilent/filamented). It is compatible with VRC Light Volumes, which can be used for lighting around the whole island rather than using realtime lights
+  - For glowing in object lighting s-ilent's [Fake Lights](https://gitlab.com/s-ilent/fake-lights) are used
+- **Light baking**
+  - Having baked lights rather than realtime lights is simply way better for performance
+- **Shadow removal**
+  - To save on draw calls, most minor items do not bring out shadows to save on re-draws
+- **Level of Detail (LOD)
+  - The farther you go, the lower the poly-count of an object is
+  - Importantly, transparent materials are swapped with opaque ones to prevent overdraw
+- **GPU instancing on materials**
+  - An alternative to static batching, this allows you to put multiple copies of the same model in bulk without adding a lot more draw calls
+- **Aggressive Texture Compression**
+  - As people tend not to zoom in close on details, you don't really need high definition everywhere
+  - This is more aggressively done in UI
+- **Sound Compression / Mono Sound**
+  - Mono is done on spacial audio and some short interactive sounds, like lights flickering or interacting using the smartphone.
+  - This is adjusted only to the point where the quality is not noticeable that it is lowered
