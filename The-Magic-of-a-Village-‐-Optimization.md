@@ -34,6 +34,7 @@ As of May 10, the Hop Cat Hometown contains the following:
 - Several minor things
 
 Although there is a lot to this world, the world size is only `87.93 MB` as of May 10.
+<br>The world is built to have fiaKaiera having a performance constantly above 60 FPS in VR solo. (above 72FPS in enclosed interiors)
 <br>This world is a somewhat aggressive example of optimization in performance and network efficiency.
 
 The following techniques are used:
