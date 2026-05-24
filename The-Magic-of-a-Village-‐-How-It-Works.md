@@ -67,7 +67,7 @@ public override void OnPlayerRestored(VRCPlayerApi player)
 {
    if (player != Networking.LocalPlayer) return;
    if (PlayerData.TryGetString(player, persistenceKey, out string value)) {
-      if (key == persistenceValue)
+      if (value == persistenceValue)
          SendCustomEvent(nameof(TeleportLocalPlayer));
    }
 }
