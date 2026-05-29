@@ -14,7 +14,7 @@ If you're looking for links and tools related to the talk, go [here](https://git
   - [How It Works](https://github.com/fiaKaiera/vrc-shared-spaces/wiki/The-Magic-of-a-Village-%E2%80%90-How-It-Works)
     - [Code Examples](https://github.com/fiaKaiera/vrc-shared-spaces/wiki/The-Magic-of-a-Village-%E2%80%90-How-It-Works#udonsharp)
   - Considerations
-    - Preferences
+    - [Preferences](https://github.com/fiaKaiera/vrc-shared-spaces/wiki/The-Magic-of-a-Village-‐-Preferences)
     - [Privacy](https://github.com/fiaKaiera/vrc-shared-spaces/wiki/The-Magic-of-a-Village-%E2%80%90-Privacy)
     - [Optimization](https://github.com/fiaKaiera/vrc-shared-spaces/wiki/The-Magic-of-a-Village-%E2%80%90-Optimization)
-- Questions asked by the community
+- [Community Asked Questions](https://github.com/fiaKaiera/vrc-shared-spaces/wiki/Community-Asked-Questions)
