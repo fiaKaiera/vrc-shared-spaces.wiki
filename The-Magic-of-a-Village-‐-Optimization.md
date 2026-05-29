@@ -42,18 +42,22 @@ Although there is a lot to this world, the world size is only `87.93 MB` as of M
 ### Techniques Used
 The following techniques are used:
 - **Occlusion culling**
-  - Easy to do, geometry is hidden based on your position and view of the camera
+  - Easy to do, static geometry is hidden based on your position and view of the camera
   - Some places deliberately hide geometry behind objects so they do not render, such as areas behind homes or the floating islands covered by the mountain
+  - You can easily do this in Unity's occlusion tab
 
 - **Loading areas**
   - Many of the areas of the island have different loading zones. One obvious example is in the history area, under the stairs by the Hopcat Sapling (East) teleport point
   - Many items are disabled this way to make way for performance, saving in both processing and performance costs
+  - This is done with Udon triggers that disable objects whenever the local player enters or exits a Box or Sphere collider
 
 - **Toggleable items**
   - Most synced pickups and Udon-related objects that are rarely used are replaced with static variants. Though it requires interaction to turn it back into a pickup, this saves pickups from constantly syncing or updating even when idle, with the static variants being able to unload when outside their loading zone
+  - There's two copies of an object: a static non-moving version and the actual object. The actual object is disabled until any user interacts with the static version, which will swap it with the actual object
 
 - **Distance-based Update Rate**
-  - Depending on the distance of the player some Udon scripts update higher or lower depending if they are close to an object or not, such as doors
+  - Depending on the distance of the local player some Udon scripts update higher or lower depending if they are close to an object or not, such as doors
+  - This is just an Udon script that calls an alternative `Update()` function on certain objects using `SendCustomEventDelayedSeconds()` with the interval dictated by the local player's position
 
 - **Lighter shaders**
   - Most of the materials are simply s-ilent's [Filamented](https://gitlab.com/s-ilent/filamented). It is compatible with [VRC Light Volumes](https://github.com/REDSIM/VRCLightVolumes), which can be used for lighting around the whole island rather than using realtime lights
@@ -82,5 +86,5 @@ The following techniques are used:
   - This is adjusted only to the point where the quality is not noticeable that it is lowered
 
 - **Unified Font**
-  - A highly-specific filesize-saving measure and for consistency. All instances of any Text or TMP_Text component uses [Noto Sans Japanese](https://fonts.google.com/noto/specimen/Noto+Sans+JP).
-  - If not managed well, multi-language fonts can be large, especially compiled as a text atlas for TextMeshPro.
+  - A highly-specific filesize-saving measure and for consistency. Within the world, all instances of any Text or TMP_Text component use [Noto Sans Japanese](https://fonts.google.com/noto/specimen/Noto+Sans+JP)
+  - If not managed well, multi-language fonts can be large, especially compiled as a text atlas for TextMeshPro
