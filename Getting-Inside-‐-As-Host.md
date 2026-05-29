@@ -32,6 +32,7 @@ All instances created will end up "out of date". This can lead to situations whe
 The following are reasons to update your instance:
 - VRChat instance updates
 <br>**Example:** "The instance you are trying to join is on an older version." is an error that open-beta or non-PC users face when VRChat changes underlying functions to instances.
+
 - Specific world author changes
 <br>**Example:** The instance capacity (a.k.a. the amount of users an instance can hold) is changed. Your current instance will maintain the old amount, no matter how many times the world gets updated. However, changes inside the world file itself should be fine without updating the instance link (geometry, in-world scripts, lighting, etc.)
 
