@@ -69,6 +69,7 @@ The following techniques are used:
 
 - **Shadow removal**
   - To save on draw calls, most minor items do not bring out shadows to save on re-draws
+  - This is done by simply disabling shadows within an object's Mesh Renderer/Skinned Mesh Renderer
 
 - **Level of Detail (LOD)**
   - The farther you go, the lower the poly-count of an object is
@@ -76,10 +77,11 @@ The following techniques are used:
 
 - **GPU instancing on materials**
   - An alternative to static batching, this allows you to put multiple copies of the same model in bulk without adding a lot more draw calls
+  - This is enabled through any material's shader properties, though the objects cannot be Lightmap Static
 
 - **Aggressive Texture Compression**
   - As people tend not to zoom in close on details, you don't really need high definition everywhere. Many textures are compressed into atlasses that are less than 1024x1024, even forgoing using normal maps in places most do not notice
-  - This is more aggressively done in UI, to even have textures sized down to 64x64 or 32x32, as most of the time they are viewed from a decent distance away
+  - This is more aggressively done in the Unity property tab on a texture, to even have textures sized down to 64x64 or 32x32, as most of the time they are viewed from a decent distance away
 
 - **Sound Compression / Mono Sound**
   - Mono is done on spacial audio and some short interactive sounds, like lights flickering or interacting using the smartphone.
