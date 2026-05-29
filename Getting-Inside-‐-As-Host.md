@@ -95,7 +95,7 @@ Give these the following to the members of your shared home, and do not forget t
     - You should have a link that starts with `https://`.
 
 # Other Use Cases
-This kind of system can be used for any situation that calls for people needing to get inside a specific instance without sending an invite or navigating through groups. However, this only works for one instance situations and the instance should never be closed, so instance queues do not work with this system.
+This kind of system can be used for any situation that calls for people needing to get inside a specific instance without sending an invite or navigating through groups. However, this only works for one instance situations and the instance should never be closed. Group instance queues may work with this system, [depending on who is entering](https://wiki.vrchat.com/wiki/Instances#Queues).
 
 Examples:
 - Event Café Staff
