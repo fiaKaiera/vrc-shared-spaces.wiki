@@ -74,7 +74,7 @@ Even though the following example is usable on its own, unless you only plan to 
 ## UdonGraph
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/2379a8c5-77f0-4ace-a740-1968f2fb2b7f" />
 
-You can download the Udon Graph Program Asset [`SpawnByDisplayName.asset` here](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/UdonGraph/SpawnByPlayerData.asset) (right-click -> 'Save Link As...') or the [unitypackage](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/UdonGraph/VRCSS-UdonGraph-Scripts.unitypackage) and put it inside your project to see its contents and to see it in action.
+You can download the Udon Graph Program Asset [`SpawnByPlayerData.asset` here](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/UdonGraph/SpawnByPlayerData.asset) (right-click -> 'Save Link As...') or the [unitypackage](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/UdonGraph/VRCSS-UdonGraph-Scripts.unitypackage) and put it inside your project to see its contents and test the script out yourself.
 
 If you don't specify `spawnLocation`, this will default to the `Transform` the UdonBehaviour is placed in.
 
