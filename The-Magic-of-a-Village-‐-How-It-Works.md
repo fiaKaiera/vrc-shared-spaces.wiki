@@ -5,7 +5,8 @@ It all boils down to one simple idea: **Unique Spawnpoints**.
 Simply put, you want to teleport the player to a specified spot determined by what info the player has, usually through their display name.
 This can only be done through Udon.
 
-If you don't want to make this system yourself, there are people who have done it before! We suggest you try out [fiaKaiera's Unique Spawnpoints](https://github.com/fiaKaiera/vpm-listing/tree/main/Packages/net.fiakaiera.spawnpoints#unique-spawnpoints).
+> [!TIP]
+> If you don't want to make this system yourself, there are people who have done it before! We suggest you try out [fiaKaiera's Unique Spawnpoints](https://github.com/fiaKaiera/vpm-listing/tree/main/Packages/net.fiakaiera.spawnpoints#unique-spawnpoints).
 
 # Using Display Name
 The user ID and username are inaccessible via Udon, so the only way to determine users is through their Display Name.
@@ -15,12 +16,28 @@ The user ID and username are inaccessible via Udon, so the only way to determine
 > It's best to copy the display name from the VRChat website, as character conversions occur, including space.
 > <br>**Example:** `==Cat==` vs `＝＝Cat＝＝`, the latter being the correct one.
 
-The following example teleports the `LocalPlayer`'s location to a specified `Transform` if the specified `displayName` matches.
+The following example teleports the `LocalPlayer`'s location to a specified `Transform` if the specified `displayName` matches 10 frames after the player has loaded in-world.
 <br>Even though using the following example is usable on its own, unless you only plan to detect one user, do not use this as there are better ways of teleporting multiple users to their destinations.
 
 It's important that you add a slight delay of at least 10 frames before you teleport the player. Otherwise it would simply outright fail.
 
+## UdonGraph
+<img width="1210" height="667" alt="image" src="https://github.com/user-attachments/assets/296d7d23-ceee-4b97-ba07-7f6e406b1ccb" />
+
+You can download the Udon Graph Program Asset `SpawnByDisplayName.asset` here and put it inside your project to see its contents.
+
+If you don't specify `spawnLocation`, this will default to the `Transform` the UdonBehaviour is placed in.
+
+## CyanTrigger
+> [!CAUTION]
+> [CyanTrigger will not be receiving any new feature updates](https://github.com/CyanLaser/CyanTrigger#cyantrigger-deprecation), but should continue to work for some time. Long term, [it is recommended to learn the official creation tools](https://creators.vrchat.com/worlds/udon/). If you're versed with CyanTrigger, UdonGraph works similarly, and if you wish to tackle UdonSharp, most functions already act similarly and you only need to know how coding works.
+
+You can download the CyanTriggerProgram `SpawnByDisplayName.asset` here and put it inside your project to see its contents.
+
+⚠️ Do not forget to set the `spawnLocation` variable for the script to run.
+
 ## UdonSharp
+⚠️ Remember to set the `spawnLocation` variable on the GameObject for the script to run, otherwise the script will fail.
 ```csharp
 // From vrc-shared-spaces by fiaKaiera
 // https://github.com/fiaKaiera/vrc-shared-spaces (MIT license)
@@ -29,31 +46,49 @@ const int FRAME_DELAY = 10;
 
 VRCPlayerApi localPlayer;
 [SerializeField] string playerDisplayName = "DatOneMFInParticular";
-[SerializeField] Transform teleportLocation;
+[SerializeField] Transform spawnLocation;
 
 void Start()
 {
-   localPlayer = Networking.LocalPlayer;
-   if (localPlayer.displayName == playerDisplayName)
-      SendCustomEventDelayedFrames(nameof(TeleportLocalPlayer), FRAME_DELAY);
+    localPlayer = Networking.LocalPlayer;
+    if (localPlayer.displayName == playerDisplayName)
+        SendCustomEventDelayedFrames(nameof(TeleportLocalPlayer), FRAME_DELAY);
 }
 
 public void TeleportLocalPlayer() =>
-   localPlayer.TeleportTo(teleportLocation.position, teleportLocation.rotation, VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation.Default, false);
+    localPlayer.TeleportTo(spawnLocation.position, spawnLocation.rotation, VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation.Default, false);
 ```
+You can download the U# Script `SpawnByDisplayName.cs` here and put it inside your project should you want to see this script in action.
 
 # Using PlayerData
 The `PlayerData` class can be used to store user info through persistence.
 <br>This system does fail when the PlayerData gets corrupted or wiped at any point.
 <br>The user can reset their own user data as well from the world's menu.
 
-The following example teleports the `LocalPlayer`'s location to a specified `Transform` if the specified key and value pair is present and matching within the `LocalPlayer`'s `PlayerData`. An event to save the player's spawn location to the `Transform` (`SaveLocation()`) is included, but not modifying or removing it.
+The following example teleports the `LocalPlayer`'s location to a specified `Transform` if the specified key and value pair is present and matching within the `LocalPlayer`'s `PlayerData` after the `LocalPlayer` has loaded their `PlayerData` in-world. An event to save the player's spawn location to the `Transform` (`SaveLocation()`) is included, but not modifying or removing it.
 
 You can opt to instead code your own solution that saves the location and rotation as a list of doubles, or the transform's name or index of a Transform array as object references cannot be saved in persistence.
 
 Even though the following example is usable on its own, unless you only plan to detect one user, do not use this as there are better ways of teleporting multiple users to their destinations.
 
+## UdonGraph
+<img width="1464" height="810" alt="image" src="https://github.com/user-attachments/assets/2379a8c5-77f0-4ace-a740-1968f2fb2b7f" />
+
+You can download the Udon Graph Program Asset `SpawnByPlayerData.asset` here and put it inside your project to see its contents.
+
+If you don't specify `spawnLocation`, this will default to the `Transform` the UdonBehaviour is placed in.
+
+## CyanTrigger
+> [!CAUTION]
+> [CyanTrigger will not be receiving any new feature updates](https://github.com/CyanLaser/CyanTrigger#cyantrigger-deprecation), but should continue to work for some time. Long term, [it is recommended to learn the official creation tools](https://creators.vrchat.com/worlds/udon/). If you're versed with CyanTrigger, UdonGraph works similarly, and if you wish to tackle UdonSharp, most functions already act similarly and you only need to know how coding works.
+
+You can download the CyanTriggerProgram `SpawnByPlayerData.asset` here and put it inside your project to see its contents.
+
+⚠️ Do not forget to set the `spawnLocation` variable for the script to run.
+
 ## UdonSharp
+- ⚠️ The script should contain `using VRC.SDK3.Persistence;`
+- ⚠️ Remember to set the `spawnLocation` variable on the GameObject for the script to run, otherwise the script will fail.
 ```csharp
 // From vrc-shared-spaces by fiaKaiera
 // https://github.com/fiaKaiera/vrc-shared-spaces (MIT license)
@@ -61,21 +96,28 @@ Even though the following example is usable on its own, unless you only plan to 
 VRCPlayerApi localPlayer;
 [SerializeField] string persistenceKey = "LocationSaved";
 [SerializeField] string persistenceValue = "Yes";
-[SerializeField] Transform teleportLocation;
+[SerializeField] Transform spawnLocation;
 
 public override void OnPlayerRestored(VRCPlayerApi player)
 {
-   if (player != Networking.LocalPlayer) return;
-   if (PlayerData.TryGetString(player, persistenceKey, out string value)) {
-      if (value == persistenceValue)
-         SendCustomEvent(nameof(TeleportLocalPlayer));
-   }
+    if (player != Networking.LocalPlayer) return;
+    localPlayer = Networking.LocalPlayer;
+
+    if (PlayerData.TryGetString(player, persistenceKey, out string value)) {
+        if (value == persistenceValue)
+            SendCustomEvent(nameof(_TeleportLocalPlayer));
+    }
 }
 
-public void TeleportLocalPlayer() =>
-   localPlayer.TeleportTo(teleportLocation.position, teleportLocation.rotation, VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation.Default, false);
+public void _TeleportLocalPlayer()
+{
+    if (!Utilities.IsValid(localPlayer)) return;
+    localPlayer.TeleportTo(spawnLocation.position, spawnLocation.rotation, VRC_SceneDescriptor.SpawnOrientation.Default, false);
+}
 
 // Call this as an event or function to save the player's location
 public void SaveLocation() =>
-   PlayerData.SetString(persistenceKey, persistenceValue);
+    PlayerData.SetString(persistenceKey, persistenceValue);
 ```
+
+You can download the U# Script `SpawnByPlayerData.cs` here and put it inside your project should you want to see this script in action.
