@@ -22,7 +22,7 @@ The following example teleports the `LocalPlayer`'s location to a specified `Tra
 It's important that you add a slight delay of at least 10 frames before you teleport the player. Otherwise it would simply outright fail.
 
 ## UdonGraph
-<img width="1210" height="667" alt="image" src="https://github.com/user-attachments/assets/296d7d23-ceee-4b97-ba07-7f6e406b1ccb" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/296d7d23-ceee-4b97-ba07-7f6e406b1ccb" />
 
 You can download the Udon Graph Program Asset `SpawnByDisplayName.asset` here and put it inside your project to see its contents.
 
@@ -72,7 +72,7 @@ You can opt to instead code your own solution that saves the location and rotati
 Even though the following example is usable on its own, unless you only plan to detect one user, do not use this as there are better ways of teleporting multiple users to their destinations.
 
 ## UdonGraph
-<img width="1464" height="810" alt="image" src="https://github.com/user-attachments/assets/2379a8c5-77f0-4ace-a740-1968f2fb2b7f" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2379a8c5-77f0-4ace-a740-1968f2fb2b7f" />
 
 You can download the Udon Graph Program Asset `SpawnByPlayerData.asset` here and put it inside your project to see its contents.
 
