@@ -24,7 +24,7 @@ It's important that you add a slight delay of at least 10 frames before you tele
 ## UdonGraph
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/296d7d23-ceee-4b97-ba07-7f6e406b1ccb" />
 
-You can download the Udon Graph Program Asset `SpawnByDisplayName.asset` here and put it inside your project to see its contents.
+You can download the Udon Graph Program Asset [`SpawnByDisplayName.asset` here](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/UdonGraph/SpawnByDisplayName.asset) (right-click -> 'Save Link As...') or the [unitypackage](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/UdonGraph/VRCSS-UdonGraph-Scripts.unitypackage) and put it inside your project to see its contents and test the script out yourself.
 
 If you don't specify `spawnLocation`, this will default to the `Transform` the UdonBehaviour is placed in.
 
@@ -32,7 +32,7 @@ If you don't specify `spawnLocation`, this will default to the `Transform` the U
 > [!CAUTION]
 > [CyanTrigger will not be receiving any new feature updates](https://github.com/CyanLaser/CyanTrigger#cyantrigger-deprecation), but should continue to work for some time. Long term, [it is recommended to learn the official creation tools](https://creators.vrchat.com/worlds/udon/). If you're versed with CyanTrigger, UdonGraph works similarly, and if you wish to tackle UdonSharp, most functions already act similarly and you only need to know how coding works.
 
-You can download the CyanTriggerProgram `SpawnByDisplayName.asset` here and put it inside your project to see its contents.
+You can download the CyanTriggerProgram [`SpawnByDisplayName.asset` here](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/CyanTrigger/SpawnByDisplayName.asset) (right-click -> 'Save Link As...') or the [unitypackage](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/UdonGraph/VRCSS-CyanTrigger-Scripts.unitypackage) and put it inside your project to see its contents and test the script out yourself.
 
 ⚠️ Do not forget to set the `spawnLocation` variable for the script to run.
 
@@ -58,7 +58,7 @@ void Start()
 public void TeleportLocalPlayer() =>
     localPlayer.TeleportTo(spawnLocation.position, spawnLocation.rotation, VRC.SDKBase.VRC_SceneDescriptor.SpawnOrientation.Default, false);
 ```
-You can download the U# Script `SpawnByDisplayName.cs` here and put it inside your project should you want to see this script in action.
+You can download the U# Script [`SpawnByDisplayName.asset` here](https://github.com/fiaKaiera/vrc-shared-spaces/tree/main/samples/UdonSharp) or the [unitypackage](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/UdonGraph/VRCSS-UdonSharp-Scripts.unitypackage) and put it inside your project to see its contents and test the script out yourself.
 
 # Using PlayerData
 The `PlayerData` class can be used to store user info through persistence.
@@ -74,7 +74,7 @@ Even though the following example is usable on its own, unless you only plan to 
 ## UdonGraph
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/2379a8c5-77f0-4ace-a740-1968f2fb2b7f" />
 
-You can download the Udon Graph Program Asset `SpawnByPlayerData.asset` here and put it inside your project to see its contents.
+You can download the Udon Graph Program Asset [`SpawnByDisplayName.asset` here](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/UdonGraph/SpawnByPlayerData.asset) (right-click -> 'Save Link As...') or the [unitypackage](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/UdonGraph/VRCSS-UdonGraph-Scripts.unitypackage) and put it inside your project to see its contents and to see it in action.
 
 If you don't specify `spawnLocation`, this will default to the `Transform` the UdonBehaviour is placed in.
 
@@ -82,7 +82,7 @@ If you don't specify `spawnLocation`, this will default to the `Transform` the U
 > [!CAUTION]
 > [CyanTrigger will not be receiving any new feature updates](https://github.com/CyanLaser/CyanTrigger#cyantrigger-deprecation), but should continue to work for some time. Long term, [it is recommended to learn the official creation tools](https://creators.vrchat.com/worlds/udon/). If you're versed with CyanTrigger, UdonGraph works similarly, and if you wish to tackle UdonSharp, most functions already act similarly and you only need to know how coding works.
 
-You can download the CyanTriggerProgram `SpawnByPlayerData.asset` here and put it inside your project to see its contents.
+You can download the CyanTriggerProgram [`SpawnByPlayerData.asset` here](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/CyanTrigger/SpawnByPlayerData.asset) (right-click -> 'Save Link As...') or the [unitypackage](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/UdonGraph/VRCSS-CyanTrigger-Scripts.unitypackage) and put it inside your project to see its contents and test the script out yourself.
 
 ⚠️ Do not forget to set the `spawnLocation` variable for the script to run.
 
@@ -120,4 +120,4 @@ public void SaveLocation() =>
     PlayerData.SetString(persistenceKey, persistenceValue);
 ```
 
-You can download the U# Script `SpawnByPlayerData.cs` here and put it inside your project should you want to see this script in action.
+You can download the U# Script [`SpawnByPlayerData.asset` here](https://github.com/fiaKaiera/vrc-shared-spaces/tree/main/samples/UdonSharp) or the [unitypackage](https://raw.githubusercontent.com/fiaKaiera/vrc-shared-spaces/main/samples/UdonGraph/VRCSS-UdonSharp-Scripts.unitypackage) and put it inside your project to see its contents and test the script out yourself.
