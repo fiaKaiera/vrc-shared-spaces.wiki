@@ -47,7 +47,7 @@ The `PlayerData` class can be used to store user info through persistence.
 <br>This system does fail when the PlayerData gets corrupted or wiped at any point.
 <br>The user can reset their own user data as well from the world's menu.
 
-The following example teleports the `LocalPlayer`'s location to a specified `Transform` if the specified key and value pair is present and matching within the `LocalPlayer`'s `PlayerData`.
+The following example teleports the `LocalPlayer`'s location to a specified `Transform` if the specified key and value pair is present and matching within the `LocalPlayer`'s `PlayerData`. An event to save the player's spawn location to the `Transform` (`SaveLocation()`) is included, but not modifying or removing it.
 
 You can opt to instead code your own solution that saves the location and rotation as a list of doubles, or the transform's name or index of a Transform array as object references cannot be saved in persistence.
 
