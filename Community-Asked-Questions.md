@@ -139,13 +139,13 @@ The shaders I use and a good basic shader in-general would be s-ilent's Filament
 
 > **Q: Is there any performance draw for the no peeking areas, it would be useful for admin rooms in event worlds but I have to keep it minimal on the performance draw (also the named spawn for me would be used for a cam bot so no jarring cause no actual user)** (Glitchy)
 
-**A: There shouldn't be. As the no-peeking areas are essentially Post-Processing Volumes. It shouldn't affect it unless any camera enters it (VRC camera and your view).
+**A:** There shouldn't be. As the no-peeking areas are essentially Post-Processing Volumes. It shouldn't affect it unless any camera enters it (VRC camera and your view).
 
 It's good practice is to disable objects if they are too far away anyway if you want to squeeze that performance as even static object can still affect performance. The camera can only travel 15m from the player and 150m if they're using the dolly.
 
 You can also simply disable the post-processing volumes locally if it detects you or your cam bot specifically if you can do that through Udon. Alternatively, disabling them using triggers as well for people entering an area.
 
-[Other ways of obscuring a location are also available in the wiki if you want alternatives.](https://github.com/fiaKaiera/vrc-shared-spaces/wiki/The-Magic-of-a-Village-%E2%80%90-Privacy#anti-peeking)**
+[Other ways of obscuring a location are also available in the wiki if you want alternatives.](https://github.com/fiaKaiera/vrc-shared-spaces/wiki/The-Magic-of-a-Village-%E2%80%90-Privacy#anti-peeking)
 
 ---
 
