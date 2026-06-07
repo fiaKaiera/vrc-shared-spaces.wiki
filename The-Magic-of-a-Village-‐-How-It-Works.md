@@ -5,6 +5,8 @@ It all boils down to one simple idea: **Unique Spawnpoints**.
 Simply put, you want to teleport the player to a specified spot determined by what info the player has, usually through their display name.
 This can only be done through Udon.
 
+⚠️ Be careful of teleporting the player instantly. It does not work when players are still loading in the instance. The fastest way of doing it is around 1/10th of a second (or 10 frames) before teleporting. However, it's expected to be visually jarring. So do try to mitigate this, such as sending them to a blank room first or starting the instance with a fade with delay.
+
 > [!TIP]
 > If you don't want to make this system yourself, there are people who have done it before! We suggest you try out [fiaKaiera's Unique Spawnpoints](https://github.com/fiaKaiera/vpm-listing/tree/main/Packages/net.fiakaiera.spawnpoints#unique-spawnpoints).
 
