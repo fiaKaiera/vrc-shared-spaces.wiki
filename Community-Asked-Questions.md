@@ -73,7 +73,7 @@ At the end of the day learn what suits you best. You could also learn from real 
 
 > **Q: Any tips for someone that hasn't got into world creation just yet? Like, a complete beginner a.k.a. me.** (Zinkrofin)
 
-Don't look at everything when you're given a tool. In this case, Unity and/or Blender. It will overwhelm you very fast otherwise.
+**A:** Don't look at everything when you're given a tool. In this case, Unity and/or Blender. It will overwhelm you very fast otherwise.
 
 Take your time to see what everything does, and experiment. This is how I learned Godot when I was learning it for game dev, looking at what each window does.
 
