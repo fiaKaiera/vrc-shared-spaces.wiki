@@ -28,9 +28,27 @@
 **A:** All of them are listed on the repository [README](https://github.com/fiaKaiera/vrc-shared-spaces/blob/main/README.md)!
 
 # Post-event Questions
+> **Q: Is making a whole world optional? Can you use worlds uploaded by creators?** (LooLoo, Augie)
+
+**A:** Yes you can! It's optional. You can get away with just creating an instance on a world you want. This is good for events like cafés, classrooms or just general hang out spots. Hopefully people make public shared spaces too!
+
+You can use public worlds, or even non-public worlds you have access to. The whole instance logging in thing is independent from world-building.
+
+Just remember Private worlds are private for a reason, so please don't use a private world so unless you get permission.
+
+---
+
 > **Q: What's the max players you reccomend for a comfy lag free shared home?** (Prince Wabisuke)
 
 **A:** An ideal size should be around 5 or 6 people. Just in general for worlds really, but it's always up to how you do your world, and the avatars that inhabit it will make the most impact.
+
+---
+
+> **Q: What made you figure this out for [your world](https://vrchat.com/home/world/wrld_93be5aca-680d-425f-aca3-4486b624a9ef)?** (SparKy)
+
+**A:** I wanted to hang out with friends before we world hop as usual, and a town sounds cool having their own place to relax before we gather.
+
+So I decided to find out how to teleport friends ahead of time and using their display names sound perfect for it. After that, I found out the `vrchat:\\` protocol naturally because I got curious how the browser launches VRChat and started experimenting around and realized this would be useful if it can be done on other platforms and thus the months of experimenting began and I suggested the panel from there.
 
 ---
 
@@ -91,21 +109,17 @@ This is how I navigated the formerly recent [Venture into the (Un)known](https:/
 
 ---
 
-> **Q:**  When you have a world like for example your town world, a.k.a. a normal world from the community, is it possible to get that running somehow as well? Or are unity files needed for living in different houses? (Crieft_241)
+> **Q: When making the world using persistence, do you have to program a way to assign the spawn via an object only you and they know about that sets when you interact with it or can you do it all in Udon** (A Penguin)
 
-**A:** Okay I re-read this a couple of times now but I think I get it.... maybe?
+**A:** You can do so by entirely in Udon by merging both solutions together in a way. Detect their display name, set their spawn by persistence if it matches and remove the detection system afterwards.
 
-If the world is from the community and you want to set it your own shared space, it's up to the world creator to set the systems up for you to be able to set a spawn for your own home.
-
-However, if it's a project that's shared that's coming from the community, like buying a template world ([WispyWoo](https://wispywoo.gumroad.com)'s, [Lura](https://lura.booth.pm)'s, [same0609](https://same0609.booth.pm)'s, or [wakaの店](https://waka123.booth.pm/)'s works for example) you need to add the system yourself. There's my the prefab in the docs to make it easy for you.
+Alternatively, you could use triggers that disable once they have a value set on persistence.
 
 ---
 
-> **Q: What made you figure this out for your world?** (SparKy)
+> **Q: Can you also use the voice prioritization to INCREASE volume so everyone can hear one person for announcements?** (Midnight Spark)
 
-**A:** I wanted to hang out with friends before we world hop as usual, and a town sounds cool having their own place to relax before we gather.
-
-So I decided to find out how to teleport friends ahead of time and using their display names sound perfect for it. After that, I found out the `vrchat:\\` protocol naturally because I got curious how the browser launches VRChat and started experimenting around and realized this would be useful if it can be done on other platforms and thus the months of experimenting began and I suggested the panel from there.
+**A:** Yes you can using Udon, though personally I use [Udon Voice Utils](https://github.com/Guribo/UdonVoiceUtils) myself. They have an example that has a microphone to give priority over others.
 
 ---
 
@@ -135,6 +149,16 @@ You can also simply disable the post-processing volumes locally if it detects yo
 
 ---
 
+> **Q:**  When you have a world like for example your town world, a.k.a. a normal world from the community, is it possible to get that running somehow as well? Or are unity files needed for living in different houses? (Crieft_241)
+
+**A:** Okay I re-read this a couple of times now but I think I get it.... maybe?
+
+If the world is from the community and you want to set it your own shared space, it's up to the world creator to set the systems up for you to be able to set a spawn for your own home.
+
+However, if it's a project that's shared that's coming from the community, like buying a template world ([WispyWoo](https://wispywoo.gumroad.com)'s, [Lura](https://lura.booth.pm)'s, [same0609](https://same0609.booth.pm)'s, or [wakaの店](https://waka123.booth.pm/)'s works for example) you need to add the system yourself. There's my the prefab in the docs to make it easy for you.
+
+---
+
 > **Q: Do you have any zen world recommendations?** (HRudyPlayZ)
 
 **A: ** Like calm relaxing worlds? Gosh a lot of them are Japanese and would take some time to find them in my hopping history again.
@@ -142,30 +166,40 @@ You can also simply disable the post-processing volumes locally if it detects yo
 If you're on Instagram, Twitter or Bluesky, you should search for VR world photographers like Bradlee101 or Neomance to name a few. They take really nice photos to find a vibe for.
 
 These might tickle your fancy though from my recent adventures. Hope it suffices.
-- 
-- 
-- 
+- [春眠の小園](https://vrchat.com/home/world/wrld_95c73872-4422-41f5-a70a-b2c8c6b4d6cc) by さくらめさん
+- [4월은 너의 거짓말 （四月は君の嘘）](https://vrchat.com/home/world/wrld_3efb45d5-46b2-479b-9df8-aa96ba99cf7d) by Maruku／마루쿠
+- [Coze Isle](https://vrchat.com/home/world/wrld_b82a98c7-9bda-47ea-9029-4b0aa8bb624b) By Shinyflvres
 
 ---
 
-> **Q: ** ()
+> **Q: I lag alot when I join an instance of 20+ people down to 15 fps, I'm on vive. any tips?** (Zinkrofin)
 
-**A: **
+**A:** Safety settings is your friend, literally. Set it so that you're blocking Poor/Very Poor avatars and on the Quick Menu turn on Avatar Culling so they're you're not loading those who are far away.
 
----
-
-> **Q: ** ()
-
-**A: **
+Honestly the tutorial portion of this Furality's opening ceremony, the Furality Ultra [VRChat Safety Video](https://www.youtube.com/watch?v=xZiSZkG15r8&pp=ygUIZnVyYWxpdHk%3D) explains it well.
 
 ---
 
-> **Q: ** ()
+> **Q: Is there a downloadable version of the [Hop Cat Hometown](https://vrchat.com/home/world/wrld_93be5aca-680d-425f-aca3-4486b624a9ef) that can be used to edit/customize it for personal use and hosting?** (Augie)
 
-**A: **
+**A:** Sadly I cannot give you this. A lot of the geometry around the island are assets I found all over the internet.
+
+The island itself comes from the [Low Poly Ultimate Pack by polyperfect](https://assetstore.unity.com/packages/3d/props/low-poly-ultimate-pack-54733) and everything is built up from there.
+
+Other assets I've used can be found in the credits section at the town's spawn.
 
 ---
 
-> **Q: ** ()
+> **Q: Are all your prefabs custom ones like the phone public?** (Blake)
 
-**A: **
+**A:** A bunch of systems on [Hop Cat Hometown](https://vrchat.com/home/world/wrld_93be5aca-680d-425f-aca3-4486b624a9ef) are built specifically for the world. But many others are available for public. There's a credits section at the town's spawn that lists *every single asset* I've used on the world, including those that are not available to the public. (basically a link to them is missing)
+
+The phone system itself is sadly one of them because it's intertwined with its systems. (Video players, link to OpenFlight, Home locks, etc.)
+
+---
+
+> **Q: Would there be a Discord server for basic support or for others to share Udon scripts, tips and tricks or even ideas/inspiration to help others with their own shared worlds?** (KaisōAri)
+
+**A:** Honestly, I would love to have a discord like that to help out with. However, no there is none... if I would host it would be in the valley of "hosting too many servers".
+
+My Discord is moreso for my art and Vtubing stuff, so it's not a great place for it.
